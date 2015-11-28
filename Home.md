@@ -37,5 +37,5 @@
 - parameters:
   - ndl_id
   - photo
-  - description(TBD)
+  - description
 - returns insert result
