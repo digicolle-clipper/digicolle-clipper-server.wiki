@@ -3,6 +3,9 @@
 ## List all photos
 
 - method: GET
+- params:
+  - limit: max amount of photos
+  - of: offset
 - endpoint: /list
 - example output
 
