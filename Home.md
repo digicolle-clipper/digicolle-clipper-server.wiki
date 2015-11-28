@@ -4,8 +4,8 @@
 
 - method: GET
 - params:
-  - limit: max amount of photos
-  - of: offset
+  - limit(optional): max amount of photos
+  - of(optional): offset
 - endpoint: /list
 - example output
 
@@ -37,5 +37,5 @@
 - parameters:
   - ndl_id
   - photo
-  - description
+  - description(optional)
 - returns insert result
